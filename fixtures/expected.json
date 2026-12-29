@@ -1,0 +1,75 @@
+{
+  "baseDate": "2026-12-29",
+  "sample": {
+    "findings": [
+      {
+        "code": "HOLDER_MISMATCH",
+        "assetNo": "NB-0002"
+      },
+      {
+        "code": "LOCATION_MISMATCH",
+        "assetNo": "NB-0004"
+      },
+      {
+        "code": "NOT_FOUND",
+        "assetNo": "NB-0006"
+      },
+      {
+        "code": "UNREGISTERED",
+        "assetNo": "MN-0100"
+      },
+      {
+        "code": "LEAVER_UNRETURNED",
+        "assetNo": "NB-0018"
+      },
+      {
+        "code": "LEAVER_HOLDING",
+        "assetNo": "NB-0018"
+      },
+      {
+        "code": "LEAVER_UNRETURNED",
+        "assetNo": "NB-0019"
+      },
+      {
+        "code": "HOLDER_MISMATCH",
+        "assetNo": "NB-0019"
+      },
+      {
+        "code": "DISPOSED_FOUND",
+        "assetNo": "NB-0900"
+      },
+      {
+        "code": "UNKNOWN_HOLDER",
+        "assetNo": "NB-0021"
+      },
+      {
+        "code": "DUPLICATE_ASSET",
+        "assetNo": "NB-0022"
+      },
+      {
+        "code": "NOT_FOUND",
+        "assetNo": "0012"
+      },
+      {
+        "code": "UNREGISTERED",
+        "assetNo": "12"
+      }
+    ],
+    "rowErrors": [
+      "DUPLICATE_ASSET"
+    ]
+  },
+  "invalidRows": {
+    "rowErrorCodes": [
+      "MISSING_VALUE",
+      "INVALID_CODE",
+      "INVALID_DATE",
+      "DUPLICATE_EMPLOYEE"
+    ],
+    "blockedAssetNos": [
+      "NB-0003",
+      "NB-0004"
+    ],
+    "findings": []
+  }
+}
