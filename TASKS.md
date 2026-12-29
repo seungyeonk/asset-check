@@ -4,7 +4,7 @@
 - [x] GitHub 공개 저장소 asset-check 생성 (push는 workflow 권한 대기)
 - [x] Neon 프로젝트 생성(ap-southeast-1), 마이그레이션 적용 완료
 - [x] Vercel 프로젝트 연결(asset-check), DATABASE_URL·SESSION_SECRET 등록(Production, Preview), 리전 sin1
-- [ ] Vercel 프로젝트를 GitHub 저장소와 연결 (main push 후)
+- [ ] Vercel 프로젝트를 GitHub 저장소와 연결: 자동 연결 실패(Vercel GitHub App 설치 필요, 사용자 조치)
 - [ ] Vercel 배포 보호(Vercel Authentication) 끄기 — 공개 URL 접속용, 대시보드에서 사용자가 설정
 - [ ] Codex에 저장소 연결, 설치 명령 `npx -y npm@11 ci`
 
