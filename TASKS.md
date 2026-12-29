@@ -13,7 +13,8 @@
 - [ ] 업로드 API(POST /api/batches, 도메인 parseWorkbook 대기)
 - [x] 조회 API: batches/latest, findings(목록·상세), assets, audit, errors (workspace 제한, 단위 테스트)
 - [ ] 처리 API와 재대조, 이력, 오류 기록, 다운로드, 초기화
-- [ ] API 테스트(SPEC 9)
+- [ ] API 테스트(SPEC 9): DB 통합 테스트는 TEST_DATABASE_URL 준비 후
+- [x] 인수인계 문서: HANDOFF.md
 
 ## 2. Codex A (feat/domain)
 - [ ] parseWorkbook
