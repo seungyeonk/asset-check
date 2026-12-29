@@ -10,7 +10,8 @@
 
 ## 1. Claude Code (feat/server)
 - [x] DB 연결, 마이그레이션, 세션 (GET /api/session 로컬과 Vercel 프리뷰 검증 완료)
-- [ ] 업로드, 조회 API
+- [ ] 업로드 API(POST /api/batches, 도메인 parseWorkbook 대기)
+- [x] 조회 API: batches/latest, findings(목록·상세), assets, audit, errors (workspace 제한, 단위 테스트)
 - [ ] 처리 API와 재대조, 이력, 오류 기록, 다운로드, 초기화
 - [ ] API 테스트(SPEC 9)
 
